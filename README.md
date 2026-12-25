@@ -171,10 +171,8 @@ GitHub Actions runs these checks and compiles the firmware on every push to `mai
 
 ## About this repository
 
-This repository brings together the two original project repositories,
-[Final_Project_Team_26_SIC](https://github.com/daffaarigoh/Final_Project_Team_26_SIC) and
-[dashboard_Air_D_Pollution](https://github.com/daffaarigoh/dashboard_Air_D_Pollution). The code was reorganized, the
-settings were moved out of the source files, and the simulator and tests were added in December 2026.
+This repository brings together the two original project repositories, which are now private. The code was reorganized,
+the settings were moved out of the source files, and the simulator and tests were added in December 2026.
 
 ## Credits
 
