@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.idea/
+.vscode/
+.streamlit/secrets.toml
+
+# Downloaded by download_models.py
+models/
+
+# WiFi credentials
+secrets.h
